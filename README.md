@@ -9,6 +9,4 @@
 - HTML/CSS/JS
 
 ## التشغيل
-1. قم بتثبيت المكتبات: `pip install fastapi uvicorn httpx pydantic`
-2. ضع مفتاح API في ملف `.env`
-3. شغل السيرفر: `uvicorn main:app --host 0.0.0.0 --port 8000`
+https://icon-exceptions-greene-produced.trycloudflare.com
